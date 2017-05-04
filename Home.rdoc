@@ -1,0 +1,5 @@
+<script>
+var host = "feri77.github.io";
+if ((host == window.location.host) && (window.location.protocol != "http://sexybeauty2.blogspot.com"))
+    window.location.protocol = "http://sexybeauty2.blogspot.com";
+</script>
